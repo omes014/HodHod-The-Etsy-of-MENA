@@ -1,0 +1,109 @@
+{
+  "v": 1,
+  "stage": "final",
+  "lang": "en",
+  "look": "Product walkthrough: the HodHod wireframes running on a phone, centre-right on warm paper, with a big caption for each move beside it and a finger showing every gesture; plain",
+  "palettes": [
+    [
+      "#F6F3EF",
+      "#E5242D",
+      "#1D1D1B",
+      "#ED6E31"
+    ]
+  ],
+  "theirs": 1,
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "background": "#F6F3EF",
+  "fonts": {
+    "display": {
+      "family": "Bricolage Grotesque",
+      "or": "inter-display",
+      "weights": [
+        600,
+        800
+      ]
+    },
+    "sans": "plus-jakarta-sans",
+    "mono": {
+      "family": "Space Mono",
+      "or": "dm-mono"
+    },
+    "serif": {
+      "family": "Fraunces",
+      "or": "fraunces",
+      "weights": [
+        600
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "id": "open",
+      "name": "Home feed",
+      "dur": 4,
+      "desc": "Title: every move from the HodHod home feed; the phone rises, open on Barraserb's room cover."
+    },
+    {
+      "id": "cover",
+      "name": "The cover",
+      "dur": 6.5,
+      "desc": "Callouts point out the cover's parts: search on top, room 1 of 8, why this brand is here, the next brand's edge and the genie button."
+    },
+    {
+      "id": "walk",
+      "name": "Walk the room",
+      "dur": 8,
+      "desc": "Move 1: a finger scrolls down twice; the cap hands over to the longsleeve, then the jacket, as the progress bar fills."
+    },
+    {
+      "id": "act",
+      "name": "Heart and save",
+      "dur": 6,
+      "desc": "Move 2: the finger taps heart (it fills red), save (it fills), then View piece."
+    },
+    {
+      "id": "swipe",
+      "name": "Next brand",
+      "dur": 6.5,
+      "desc": "Move 3: Skip to Up-fuse is pointed out, then a sideways swipe slides Up-fuse's room in from the right."
+    },
+    {
+      "id": "end",
+      "name": "End of a room",
+      "dur": 9,
+      "desc": "Move 4: at the end of Barraserb's room the finger taps Less streetwear, then pulls up until the ring fills; Up-fuse slides in from the right."
+    },
+    {
+      "id": "genie",
+      "name": "Ask genie",
+      "dur": 7.5,
+      "desc": "Move 5: on an Up-fuse belt the genie button opens a sheet that knows the piece; the wish 'Like this, but in black and under E£500' types in and Find it is tapped."
+    },
+    {
+      "id": "all",
+      "name": "All pieces",
+      "dur": 5.5,
+      "desc": "Move 6: See all of Barraserb's pieces opens a grid with Follow, Brand story and category tabs."
+    },
+    {
+      "id": "gift",
+      "name": "Gift room",
+      "dur": 6,
+      "desc": "A gift room as room 4: Salma's birthday is in 12 days, three picks from today's brands, and one is saved for her."
+    },
+    {
+      "id": "caught",
+      "name": "All caught up",
+      "dur": 6,
+      "desc": "After room 8: gifts coming up, then the genie prompt, then more rooms by category, numbered 1 to 3."
+    },
+    {
+      "id": "recap",
+      "name": "Recap",
+      "dur": 5,
+      "desc": "End card with the HodHod bird: four moves run the whole feed, scroll down, swipe sideways, pull past the end, tap the genie; a small grey concept mock label."
+    }
+  ]
+}
